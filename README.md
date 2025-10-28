@@ -2,9 +2,6 @@
 
 A functional implementation of the popular 2048 puzzle game built with React, following functional programming principles and modular architecture.
 
-## 🎮 Live Demo
-
-[Coming soon - Will be deployed on Vercel]
 
 ## 📋 Table of Contents
 
